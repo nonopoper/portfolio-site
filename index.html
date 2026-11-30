@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chris Chiu｜風景攝影作品集</title>
+<meta name="description" content="Chris Chiu，台灣風景攝影師作品集。">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="preload" as="image" href="assets/web/p22.jpg" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#works">跳至作品</a>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">Chris Chiu</a>
+  <nav class="nav__links" aria-label="主選單">
+    <a href="#works">作品</a>
+    <a href="#videos">影片</a>
+    <a href="store.html">Store</a>
+    <a href="#about">關於</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="主視覺">
+    <!-- 幻燈片：只有第一張帶 src（首屏），其餘由 script.js 在頁面載入後依序載入 -->
+    <div class="hero__slides" id="heroSlides">
+      <img class="hero__img is-active is-zoom" src="assets/web/p22.jpg" width="1280" height="1600"
+           alt="精靈沙灘，Nusa Penida" fetchpriority="high">
+      <img class="hero__img" data-src="assets/web/p01.jpg" width="1440" height="794"
+           alt="Padar 全景，Padar Island" aria-hidden="true">
+      <img class="hero__img" data-src="assets/web/p13.jpg" width="1202" height="1600"
+           alt="Kyoto，京都 Kyoto, Japan" aria-hidden="true">
+      <img class="hero__img" data-src="assets/web/p02.jpg" width="1280" height="1600"
+           alt="Leke Leke 瀑布，Ubud, Bali, Indonesia" aria-hidden="true">
+      <img class="hero__img" data-src="assets/web/p05.jpg" width="1200" height="1600"
+           alt="石門山，合歡山" aria-hidden="true">
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__dots" id="heroDots" hidden></div>
+    <div class="hero__text">
+      <h1 class="hero__name">Chris Chiu</h1>
+      <p class="hero__role">Landscape Photography</p>
+      <a class="hero__ig" href="https://www.instagram.com/chris.chiu_photography" target="_blank" rel="noopener">@chris.chiu_photography</a>
+    </div>
+    <a class="hero__cue" href="#works" aria-label="往下看作品"><span>作品</span></a>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="works-h">
+    <div class="section-head">
+      <h2 id="works-h">作品</h2>
+      <p class="section-head__count"><span id="count">17</span> 幅</p>
+    </div>
+    <div class="masonry" id="masonry"></div>
+    <noscript><p class="noscript">此頁的作品牆需要啟用 JavaScript 才能顯示。</p></noscript>
+  </section>
+
+  <section class="videos" id="videos" aria-labelledby="videos-h">
+    <div class="section-head">
+      <h2 id="videos-h">影片</h2>
+      <p class="section-head__count"><span id="vcount">5</span> 支</p>
+    </div>
+    <div class="reels" id="reels"></div>
+    <noscript><p class="noscript">此頁的影片區需要啟用 JavaScript 才能顯示。</p></noscript>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">關於</h2>
+    <div class="about__body">
+      <p class="about__lead">Chris Chiu，台灣風景攝影師。</p>
+      <dl class="about__facts">
+        <div><dt>拍攝主題</dt><dd>Landscape Photography</dd></div>
+        <div><dt>相機</dt><dd>Sony A7IV</dd></div>
+      </dl>
+      <ul class="about__links">
+        <li><a href="https://www.instagram.com/chris.chiu_photography" target="_blank" rel="noopener"><span class="about__k">Instagram</span><span class="about__v">@chris.chiu_photography</span></a></li>
+        <li><a href="https://vero.co/christars" target="_blank" rel="noopener"><span class="about__k">Vero</span><span class="about__v">vero.co/christars</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">合作邀約</h2>
+    <p class="contact__lead">風景攝影合作、照片授權與拍攝邀約，歡迎透過 Instagram 私訊聯繫。</p>
+    <a class="contact__btn" href="https://ig.me/m/chris.chiu_photography" target="_blank" rel="noopener">Instagram 私訊</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Chris Chiu</p>
+  <p style="margin-top:14px;letter-spacing:.08em"><a href="/terms.html" style="color:inherit">Terms of Service</a> · <a href="/privacy.html" style="color:inherit">Privacy Policy</a> · <a href="/refund.html" style="color:inherit">Refund Policy</a> · <a href="mailto:contact@chrischiuphotography.com" style="color:inherit">contact@chrischiuphotography.com</a></p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="大圖檢視" hidden>
+  <div class="lb__stage" id="lbStage">
+    <img class="lb__img" id="lbImg" alt="">
+  </div>
+  <div class="lb__bar">
+    <p class="lb__cap"><span class="lb__title" id="lbTitle"></span><span class="lb__loc" id="lbLoc"></span></p>
+    <p class="lb__meta"><span id="lbIdx"></span><a id="lbIg" href="#" target="_blank" rel="noopener">在 Instagram 查看</a></p>
+  </div>
+  <button class="lb__btn lb__close" id="lbClose" type="button" aria-label="關閉（Esc）">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <button class="lb__btn lb__prev" id="lbPrev" type="button" aria-label="上一張（←）">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+  </button>
+  <button class="lb__btn lb__next" id="lbNext" type="button" aria-label="下一張（→）">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+  </button>
+</div>
+
+<div class="vlb" id="vlb" role="dialog" aria-modal="true" aria-label="影片播放" hidden>
+  <div class="vlb__stage" id="vlbStage">
+    <div class="vlb__frame">
+      <iframe class="vlb__iframe" id="vlbFrame" title="Instagram 影片播放器"
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="vlb__cap"><span class="lb__title" id="vlbTitle"></span><span class="lb__loc" id="vlbLoc"></span></p>
+  </div>
+  <button class="lb__btn lb__close" id="vlbClose" type="button" aria-label="關閉（Esc）">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+</div>
+
+<script src="gallery-data.js"></script>
+<script src="videos-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
