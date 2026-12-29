@@ -274,6 +274,7 @@
   var reels = document.getElementById("reels");
   var vcountEl = document.getElementById("vcount");
   if (vcountEl) vcountEl.textContent = String(videos.length);
+  if (reels) reels.textContent = "";
   var vlb = document.getElementById("vlb");
   var vlbStage = document.getElementById("vlbStage");
   var vlbFrame = document.getElementById("vlbFrame");
